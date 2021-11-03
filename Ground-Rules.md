@@ -1,4 +1,3 @@
-# Ground Rules
 ### index
 1) semantic commit messages
 2) pull request process
